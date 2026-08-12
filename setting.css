@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fdf2ee;
+  font-family: "Segoe UI", "Pretendard", sans-serif;
+}
+
+.setting {
+  position: relative;
+  width: 360px;
+  padding: 48px 32px;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f2f2f2;
+  font-size: 18px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.back-btn:hover {
+  background: #e6e6e6;
+}
+
+h3 {
+  font-size: 22px;
+  color: #e0554f;
+  letter-spacing: 1px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.field label {
+  font-size: 14px;
+  color: #666666;
+}
+
+.field input {
+  padding: 12px 14px;
+  font-size: 18px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  outline: none;
+}
+
+.field input:focus {
+  border-color: #e0554f;
+}
+
+.btn-confirm {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: #e0554f;
+  color: #ffffff;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn-confirm:hover {
+  opacity: 0.85;
+}
